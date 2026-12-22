@@ -13,9 +13,6 @@ Currently learning AI Engineering, exploring different tech domains, and buildin
 <details>
 <summary><strong>Busy coding & Vibing to:</strong></summary>
 <br>
-<a href="https://open.spotify.com/">
-<img src="https://spotify-github-profile.kittinanx.com/api/view?uid=YOUR_SPOTIFY_USER_ID&cover_image=true&theme=default&show_offline=false&background_color=121212&interchange=false" alt="Spotify Now Playing" />
-</a>
 </details>
 
 <br>
@@ -26,7 +23,6 @@ Currently learning AI Engineering, exploring different tech domains, and buildin
 <div align="center">
 
 <img src="https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=for-the-badge&color=blue" alt="Profile Views"/>
-<img src="https://img.shields.io/github/followers/YOUR_GITHUB_USERNAME?style=for-the-badge&color=blue" alt="GitHub Followers"/>
 
 <br><br>
 
@@ -51,15 +47,12 @@ Currently learning AI Engineering, exploring different tech domains, and buildin
 <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white"/>
 <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white"/>
 <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white"/>
-<img src="https://img.shields.io/badge/JSON-000000?style=for-the-badge&logo=json&logoColor=white"/>
-<img src="https://img.shields.io/badge/Markdown-000000?style=for-the-badge&logo=markdown&logoColor=white"/>
 
 <br>
 
 <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white"/>
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"/>
 <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white"/>
-<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black"/>
 
 </div>
 
@@ -117,19 +110,64 @@ class About:
 
 <div align="center">
 
-<a href="https://github.com/YOUR_GITHUB_USERNAME">
+<table>
+<tr>
+<td width="33%" align="left" valign="top">
 
-<img src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=nord&hide_border=true&include_all_commits=true" width="32.5%" alt="GitHub Stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=nord&hide_border=true" width="32.5%" alt="Most Used Languages"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=YOUR_GITHUB_USERNAME&theme=nord&hide_border=true" width="32.5%" alt="GitHub Streak"/>
+### Stats
 
-</a>
+☆ Total Stars: ___
+
+⌘ Total Commits: ___
+
+⑂ Total PRs: ___
+
+ⓘ Total Issues: ___
+
+♧ Contributions: ___
+
+</td>
+
+<td width="33%" align="left" valign="top">
+
+### Top Languages by Repo
+
+- Python
+- JavaScript
+- C
+- C++
+- HTML
+- CSS
+
+</td>
+
+<td width="33%" align="left" valign="top">
+
+### Top Languages by Commit
+
+- Python
+- JavaScript
+- C
+- C++
+- HTML
+- CSS
+
+</td>
+</tr>
+</table>
 
 <details>
-<summary>More stats</summary>
+<summary>▼ More stats</summary>
+
 <br>
 
-<img align="center" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_GITHUB_USERNAME&theme=nord_dark" width="100%" alt="Profile Details"/>
+**GitHub Activity:** ___
+
+**Repositories:** ___
+
+**Followers:** ___
+
+**Following:** ___
 
 </details>
 

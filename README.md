@@ -1,115 +1,128 @@
-<div align="center">
+<div align="center" width="50">
 
-# Hey, I'm Yassin! 👋
+<h1>Hey there, I'm Yassin 👋</h1>
 
-### Student | Developer | Aspiring AI Engineer
+<h3>Student | Developer | AI Engineering Enthusiast</h3>
 
-I'm a student passionate about technology, software development, and artificial intelligence.
+<p>
+I'm a student passionate about software development and artificial intelligence.
+Currently learning AI Engineering, exploring different tech domains, and building projects to turn ideas into reality.
+</p>
 
-Currently exploring the world of **AI Engineering**, learning how to build intelligent applications, work with AI models, and turn ideas into real-world projects.
+<img src="https://github.com/SP-XD/SP-XD/blob/main/images/hellocoders_rounded.gif?raw=true" alt="Hello Coders" width="60%"/> <br>
 
-I believe in learning by building, experimenting, and improving every day.
+<img src="https://github.com/SP-XD/SP-XD/blob/main/images/dev-working_rounded.gif?raw=true" alt="Workspace" width="40%"/><br>
 
-<br>
+<details>
+<p><strong><summary>Busy coding & Vibing to:</summary></strong></p>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=550&lines=Learning+AI+Engineering;Building+Software+%26+AI+Projects;Exploring+the+Future+of+Technology;Always+Learning.+Always+Building." alt="Typing SVG" />
+[![Spotify](https://spotify-readme.sp-xd.vercel.app/api/spotify)](https://open.spotify.com/)
+
+</details>
+
+![Profile Views](https://komarev.com/ghpvc/?username=YOUR_GITHUB_USERNAME&style=flat&color=orange&label=PROFILE+VIEWS)
 
 </div>
 
----
+<hr>
 
-## 🚀 About Me
+![Tools I Use](https://img.shields.io/badge/-%F0%9F%9A%80%20Tools%20I%20Use-orange)
 
-- 🎓 Student interested in Computer Science and Technology.
-- 🤖 Currently learning **AI Engineering**.
-- 💻 Exploring software development and different tech domains.
-- 🧠 Interested in Machine Learning, LLMs, and AI Agents.
-- 🔨 Learning by building practical projects.
-- 🌱 Improving my programming and problem-solving skills.
-- 🎯 My goal: Become a skilled AI Engineer and Software Developer.
+![Python](https://img.shields.io/badge/Python-FFD43B?style=flat&logo=python&logoColor=darkgreen)
+![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat&logo=javascript&logoColor=F7DF1E)
+![C](https://img.shields.io/badge/C-00599C?style=flat&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=c%2B%2B&logoColor=white)
+![HTML](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
+![JSON](https://img.shields.io/badge/JSON-5E5C5C?style=flat&logo=json&logoColor=white)
+![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat&logo=markdown&logoColor=white)
 
----
+![Git](https://img.shields.io/badge/GIT-E44C30?style=flat&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
+![VSCode](https://img.shields.io/badge/Visual_Studio_Code-0078D4?style=flat&logo=visual%20studio%20code&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 
-## 🧠 Tech Interests
-
-I'm currently exploring different areas of technology:
-
-| Domain | Interests |
-|---|---|
-| Artificial Intelligence | Machine Learning, LLMs, AI Agents |
-| AI Engineering | AI Applications, APIs, Automation |
-| Software Development | Programming, Problem Solving |
-| Web Development | Frontend, Backend, Full-Stack |
-| Computer Science | Algorithms, Data Structures, CS Fundamentals |
-
----
-
-## 🛠️ Technologies & Tools
-
-### Programming Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
-
-### Web Development
-
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-
-### AI & Development
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
-
----
-
-## 📚 Currently Learning
+![AI](https://img.shields.io/badge/Artificial_Intelligence-8A2BE2?style=flat)
+![Machine Learning](https://img.shields.io/badge/Machine_Learning-FF6F00?style=flat)
+![LLMs](https://img.shields.io/badge/LLMs-412991?style=flat)
+![AI Agents](https://img.shields.io/badge/AI_Agents-008080?style=flat)
 
 ```python
-class Yassin:
-    def __init__(self):
-        self.role = "Student & Developer"
-        self.focus = "AI Engineering"
+# tools_and_interests
 
-        self.learning = [
+class AboutMe:
+    def __init__(self):
+        self.name = "Yassin"
+        self.role = "Student & Developer"
+        self.current_focus = "AI Engineering"
+
+        self.programming_languages = [
             "Python",
-            "Computer Science",
+            "JavaScript",
+            "C",
+            "C++"
+        ]
+
+        self.interests = [
+            "Artificial Intelligence",
             "Machine Learning",
             "Large Language Models",
             "AI Agents",
-            "Software Development"
+            "Software Development",
+            "Computer Science"
+        ]
+
+        self.tools = [
+            "Git",
+            "GitHub",
+            "VS Code"
         ]
 
         self.mindset = "Learn, Build, Experiment, Improve"
 
-    def say_hello(self):
-        print("Always building something new!")
+    def introduce(self):
+        print("Always learning and building something new!")
 ```
 
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=YOUR_GITHUB_USERNAME&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=YOUR_GITHUB_USERNAME&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-## ⚡ My Philosophy
-
-> Don't just consume technology. Understand it, experiment with it, and build something useful.
+- <img alt="GIF" src="https://github.com/SP-XD/SP-XD/blob/main/images/Developer.gif" width="25" /> &nbsp; Currently learning **AI Engineering & Python**.
+- <img src="https://github.com/SP-XD/SP-XD/blob/main/images/hyperkitty.gif?raw=true" width="20" /> &nbsp; Exploring **AI, Software Development & Computer Science**.
+- <img src="https://github.com/SP-XD/SP-XD/blob/main/images/message.gif" width="25" /> &nbsp; Interested in **AI, programming, technology & building projects**.
+- <img src="https://github.com/SP-XD/SP-XD/blob/main/images/letterbox.gif" width="25" /> &nbsp; Always open to **learning, collaborating & exchanging ideas**.
+- <img src="https://github.com/SP-XD/SP-XD/blob/main/images/lightning.gif?raw=true" width="12" /> &nbsp; Fun fact: I believe the best way to learn technology is to build with it.
 
 <div align="center">
 
-### Thanks for visiting my profile!
+<a href="https://github.com/YOUR_GITHUB_USERNAME">
 
-**Learning today. Building tomorrow.**
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=YOUR_GITHUB_USERNAME&theme=nord_dark" width="32.5%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=YOUR_GITHUB_USERNAME&theme=nord_dark" width="32.5%">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=YOUR_GITHUB_USERNAME&theme=nord_dark" width="32.5%">
+
+</a>
+
+<details>
+<summary>More stats</summary>
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=YOUR_GITHUB_USERNAME&theme=nord_dark" width="100%">
+
+</details>
+
+<hr>
+
+**Code Cycle**
+
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Face%20with%20Spiral%20Eyes.png" width="10%" alt="Debugging"/>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Relieved%20Face.png" width="10%" alt="It works!"/>
+
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+
+<img src="https://raw.githubusercontent.com/Tarikul-Islam-Anik/Animated-Fluent-Emojis/master/Emojis/Smilies/Astonished%20Face.png" width="10%" alt="Unexpected result!"/>
+
+<br>
+
+<h3>Learning Today. Building Tomorrow. 🚀</h3>
 
 </div>
